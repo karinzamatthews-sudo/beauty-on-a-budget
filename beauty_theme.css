@@ -1,0 +1,685 @@
+/* 6.2 Custom Beauty on a Budget presentation theme */
+
+/* Define presentation colour palette */
+
+:root {
+  --cream: #F8F5EF;
+  --forest: #536B5B;
+  --sage: #91AA99;
+  --beige: #D3B4A0;
+  --rose: #B78091;
+  --charcoal: #303830;
+  --white: #FFFFFF;
+  --light-sage: #E5EBE3;
+}
+
+/* Presentation background */
+
+body {
+  background: var(--cream);
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--charcoal);
+}
+
+slides > slide {
+  background: var(--cream) !important;
+  color: var(--charcoal);
+  border-radius: 0;
+  box-shadow: none;
+  padding: 35px 55px;
+  box-sizing: border-box;
+}
+
+/* Slide headings */
+
+slides > slide h2 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  font-weight: normal;
+  color: var(--forest);
+  letter-spacing: -0.5px;
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--beige);
+}
+
+slides > slide h3 {
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-weight: normal;
+  color: var(--forest);
+  margin-bottom: 10px;
+}
+
+/* Body text */
+
+slides > slide p,
+slides > slide li {
+  font-size: 19px;
+  line-height: 1.45;
+  color: var(--charcoal);
+}
+
+slides > slide strong {
+  color: var(--forest);
+}
+
+/* Title slide */
+
+slides > slide.title-slide {
+  background: linear-gradient(
+    135deg,
+    #F8F5EF 0%,
+    #E5EBE3 100%
+  ) !important;
+  border-left: 14px solid var(--sage);
+}
+
+.title-slide hgroup {
+  bottom: 110px;
+  left: 65px;
+  right: 65px;
+}
+
+.title-slide hgroup h1 {
+  font-family: Georgia, serif;
+  font-size: 76px;
+  font-weight: normal;
+  color: var(--forest);
+  letter-spacing: -2px;
+  line-height: 1.1;
+}
+
+.title-slide hgroup h2 {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  font-style: italic;
+  color: var(--forest);
+  border: none;
+  line-height: 1.3;
+}
+
+.title-slide hgroup p {
+  color: var(--charcoal);
+  font-size: 20px;
+}
+
+/* Slide content */
+
+slides > slide > article {
+  margin-top: 15px;
+}
+
+/* Eyebrow labels */
+
+.section-label {
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: bold;
+  color: var(--forest);
+  margin-bottom: 12px;
+}
+
+/* KPI card layout */
+
+.kpi-row {
+  display: flex;
+  gap: 18px;
+  margin: 15px 0;
+  align-items: stretch;
+}
+
+.kpi-card {
+  flex: 1;
+  background: var(--white);
+  border-top: 4px solid var(--sage);
+  padding: 16px 20px;
+  border-radius: 6px;
+  min-width: 0;
+}
+
+.kpi-value {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  color: var(--forest);
+  line-height: 1.2;
+}
+
+.kpi-label {
+  font-size: 15px;
+  color: var(--charcoal);
+  margin-top: 6px;
+}
+
+/* Two-column layout */
+
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.two-column > div {
+  min-width: 0;
+}
+
+/* Chart and commentary layout */
+
+.chart-insight-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.chart-insight-layout > div {
+  min-width: 0;
+}
+
+/* Key insight callouts */
+
+.insight-box {
+  background: var(--light-sage);
+  border-left: 5px solid var(--sage);
+  padding: 16px 20px;
+  margin-top: 14px;
+  border-radius: 4px;
+}
+
+.insight-box p {
+  font-size: 18px;
+  line-height: 1.35;
+  margin: 0;
+}
+
+/* Highlighted statistics */
+
+.highlight-stat {
+  font-family: Georgia, serif;
+  font-size: 48px;
+  color: var(--forest);
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.highlight-rose {
+  color: var(--rose);
+}
+
+/* Supporting source information */
+
+.source-note {
+  font-size: 12px;
+  line-height: 1.35;
+  color: var(--forest);
+  margin-top: 10px;
+}
+
+/* References and limitations */
+
+.reference-text,
+.reference-text p,
+.reference-text li {
+  font-size: 14px !important;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.reference-text a {
+  color: var(--forest);
+}
+
+/* Interactive visualisations */
+
+.html-widget {
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.plotly {
+  background: var(--cream);
+}
+
+/* Tables */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+
+table th {
+  background: var(--forest);
+  color: var(--white);
+  padding: 10px;
+}
+
+table td {
+  padding: 10px;
+  border-bottom: 1px solid var(--beige);
+}
+
+table tr:nth-child(even) {
+  background: var(--light-sage);
+}
+
+/* Slide numbers */
+
+slides > slide:not(.nobackground):after {
+  color: var(--forest);
+  font-size: 12px;
+}
+
+/* Links */
+
+a {
+  color: var(--forest);
+  text-decoration-color: var(--sage);
+}
+
+/* Remove unnecessary decorative backgrounds */
+
+slides > slide.backdrop {
+  background: #E5EBE3 !important;
+}
+
+/* Refine KPI cards and source notes */
+
+slides > slide .kpi-value {
+  font-family: Georgia, serif !important;
+  font-size: 38px !important;
+  font-weight: bold;
+  color: #536B5B !important;
+  line-height: 1.1;
+}
+
+slides > slide .kpi-label {
+  font-size: 15px !important;
+  color: #303830;
+  margin-top: 8px;
+}
+
+.kpi-card {
+  padding: 12px 20px;
+}
+
+.kpi-row {
+  margin: 8px 0 12px;
+  gap: 18px;
+}
+
+slides > slide .source-note,
+slides > slide .source-note p {
+  font-size: 12px !important;
+  color: #536B5B !important;
+  line-height: 1.3;
+  margin-top: 5px;
+}
+
+/* Final KPI and source typography */
+
+.kpi-value,
+.kpi-value p {
+  font-family: Georgia, serif !important;
+  font-size: 36px !important;
+  font-weight: bold !important;
+  color: #536B5B !important;
+  line-height: 1.1 !important;
+  margin: 0 !important;
+}
+
+.kpi-label,
+.kpi-label p {
+  font-size: 15px !important;
+  margin: 5px 0 0 0 !important;
+}
+
+.source-note,
+.source-note p {
+  font-size: 12px !important;
+  color: #536B5B !important;
+  margin: 0 !important;
+}
+
+.kpi-card {
+  padding: 12px 20px !important;
+}
+
+/* Final presentation layout refinements */
+
+slides > slide:not(.title-slide) {
+  padding: 25px 45px !important;
+}
+
+slides > slide h2 {
+  font-size: 34px !important;
+  margin-bottom: 5px !important;
+  padding-bottom: 8px !important;
+}
+
+slides > slide > article {
+  margin-top: 8px !important;
+}
+
+slides > slide p,
+slides > slide li {
+  font-size: 17px !important;
+  line-height: 1.3 !important;
+}
+
+slides > slide h3 {
+  font-size: 22px !important;
+  margin: 8px 0 !important;
+}
+
+.section-label {
+  font-size: 12px !important;
+  margin-bottom: 8px !important;
+}
+
+.kpi-row {
+  margin: 8px 0 !important;
+  gap: 16px !important;
+}
+
+.kpi-card {
+  padding: 10px 16px !important;
+}
+
+slides > slide .kpi-value,
+slides > slide .kpi-value p {
+  font-family: Georgia, serif !important;
+  font-size: 34px !important;
+  color: #536B5B !important;
+  line-height: 1.1 !important;
+  margin: 0 !important;
+}
+
+slides > slide .kpi-label,
+slides > slide .kpi-label p {
+  font-size: 14px !important;
+  line-height: 1.2 !important;
+  margin: 4px 0 0 !important;
+}
+
+.insight-box {
+  padding: 10px 15px !important;
+  margin-top: 8px !important;
+}
+
+slides > slide .insight-box p {
+  font-size: 16px !important;
+  line-height: 1.3 !important;
+  margin: 0 !important;
+}
+
+slides > slide .source-note,
+slides > slide .source-note p {
+  font-size: 11px !important;
+  line-height: 1.2 !important;
+  color: #536B5B !important;
+  margin: 5px 0 0 !important;
+}
+
+.highlight-stat {
+  font-size: 42px !important;
+  margin-bottom: 4px !important;
+}
+
+.two-column,
+.chart-insight-layout {
+  gap: 18px !important;
+}
+
+slides > slide .reference-text,
+slides > slide .reference-text p,
+slides > slide .reference-text li {
+  font-size: 14px !important;
+  line-height: 1.3 !important;
+}
+
+/* =========================
+   COVER SLIDE REDESIGN
+   ========================= */
+
+.title-slide {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(245, 243, 238, 0.98) 0%,
+      rgba(245, 243, 238, 0.96) 58%,
+      rgba(233, 239, 232, 0.92) 100%
+    );
+  background-color: #f5f3ee;
+  color: #5c7467;
+  position: relative;
+  overflow: hidden;
+}
+
+/* soft editorial background panels */
+.title-slide::before {
+  content: "";
+  position: absolute;
+  top: 6%;
+  right: 4%;
+  width: 42%;
+  height: 78%;
+  background:
+    radial-gradient(circle at 30% 25%, rgba(145,170,153,0.22) 0%, rgba(145,170,153,0.08) 28%, transparent 58%),
+    radial-gradient(circle at 70% 65%, rgba(201,177,157,0.18) 0%, rgba(201,177,157,0.06) 24%, transparent 58%),
+    linear-gradient(180deg, rgba(255,255,255,0.20), rgba(255,255,255,0.04));
+  border-radius: 28px;
+  z-index: 0;
+}
+
+/* position the text block */
+.title-slide hgroup {
+  position: absolute;
+  left: 7%;
+  top: 16%;
+  width: 50%;
+  z-index: 2;
+  margin: 0;
+}
+
+/* "THE SKINCARE EDIT" label */
+.title-slide hgroup::before {
+  content: "THE SKINCARE EDIT";
+  display: block;
+  margin-bottom: 26px;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #6f8578;
+}
+
+/* main title */
+.title-slide hgroup h1 {
+  margin: 0 0 16px 0;
+  font-size: 60px;
+  line-height: 1.02;
+  font-weight: 600;
+  color: #587060;
+  max-width: 8ch;
+}
+
+/* subtitle */
+.title-slide hgroup h2 {
+  margin: 0 0 38px 0;
+  font-size: 24px;
+  line-height: 1.35;
+  font-style: italic;
+  font-weight: 400;
+  color: #7a847d;
+  max-width: 95%;
+}
+
+/* author block */
+.title-slide hgroup p {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #4b4f4c;
+}
+
+.title-slide .cover-meta {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 15px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #7a847d;
+}
+
+/* remove any extra spacing under title slide */
+.title-slide article {
+  display: none;
+}
+
+/* hide slide number on cover only */
+.title-slide .slide-number {
+  display: none !important;
+}
+
+/* Final cover slide styling */
+
+slides > slide.title-slide {
+  background: linear-gradient(
+    110deg,
+    #F8F5EF 0%,
+    #F8F5EF 55%,
+    #E5EBE3 100%
+  ) !important;
+}
+
+slides > slide.title-slide hgroup {
+  position: absolute !important;
+  top: 100px !important;
+  bottom: auto !important;
+  left: 65px !important;
+  right: auto !important;
+  width: 52% !important;
+}
+
+slides > slide.title-slide hgroup::before {
+  content: "THE SKINCARE EDIT";
+  display: block;
+  font-size: 15px !important;
+  font-family: Arial, sans-serif;
+  letter-spacing: 4px;
+  font-weight: bold;
+  color: #536B5B;
+  margin-bottom: 28px;
+}
+
+slides > slide.title-slide hgroup h1 {
+  font-family: Georgia, serif !important;
+  font-size: 68px !important;
+  line-height: 1.05 !important;
+  font-weight: normal !important;
+  color: #536B5B !important;
+  max-width: 500px !important;
+  margin-bottom: 24px !important;
+}
+
+slides > slide.title-slide hgroup h2 {
+  font-size: 28px !important;
+  line-height: 1.3 !important;
+  color: #536B5B !important;
+  font-style: italic !important;
+  border: none !important;
+}
+
+slides > slide.title-slide hgroup p {
+  font-size: 18px !important;
+  margin-top: 30px !important;
+}
+
+/* Final photographic cover design */
+
+slides > slide.title-slide {
+  background: #F8F5EF !important;
+  background-image: none !important;
+  overflow: hidden !important;
+  border-left: 10px solid #91AA99 !important;
+}
+
+/* Skincare photograph */
+
+slides > slide.title-slide::before {
+  content: "" !important;
+  position: absolute !important;
+  top: 0 !important;
+  right: 0 !important;
+  width: 43% !important;
+  height: 100% !important;
+
+  background: url("cover_photo.jpg")
+    center center / cover no-repeat !important;
+
+  border-radius: 0 !important;
+  z-index: 0 !important;
+}
+
+/* Cover text positioning */
+
+slides > slide.title-slide hgroup {
+  position: absolute !important;
+  top: 110px !important;
+  bottom: auto !important;
+  left: 60px !important;
+  right: auto !important;
+  width: 47% !important;
+  z-index: 2 !important;
+}
+
+/* Editorial heading */
+
+slides > slide.title-slide hgroup::before {
+  content: "THE SKINCARE EDIT" !important;
+  display: block !important;
+  font-family: Arial, sans-serif !important;
+  font-size: 14px !important;
+  letter-spacing: 4px !important;
+  font-weight: bold !important;
+  color: #536B5B !important;
+  margin-bottom: 25px !important;
+}
+
+/* Main title */
+
+slides > slide.title-slide hgroup h1 {
+  font-family: Georgia, serif !important;
+  font-size: 65px !important;
+  line-height: 1.1 !important;
+  font-weight: normal !important;
+  color: #536B5B !important;
+  margin: 0 0 20px 0 !important;
+  max-width: none !important;
+}
+
+/* Subtitle */
+
+slides > slide.title-slide hgroup h2 {
+  font-family: Georgia, serif !important;
+  font-size: 27px !important;
+  line-height: 1.35 !important;
+  font-style: italic !important;
+  color: #536B5B !important;
+  border: none !important;
+  margin-bottom: 35px !important;
+}
+
+/* Author and course details */
+
+slides > slide.title-slide hgroup p {
+  font-family: Arial, sans-serif !important;
+  font-size: 18px !important;
+  line-height: 1.5 !important;
+  color: #303830 !important;
+}
